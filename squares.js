@@ -69,6 +69,11 @@ function changesColors(){
     let allSquares = document.querySelectorAll(".square");
     //for of loop or just do a reg for loop with index
     //change
+
+
+    for(let square of allSquares){
+        square.style.backgroundColor = getRandomColor();
+    }
 }
 
 //attach functions to the buttons DO!
