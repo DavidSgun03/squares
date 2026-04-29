@@ -1,5 +1,7 @@
 let squareArea = document.querySelector("#squarearea");
-
+document.querySelector("#add").onclick=addSquare;
+//attach the function!
+document.querySelector("#ChangeColor").onclick=changesColors;
 let squareCount = parseInt(Math.random()*21)+30; //30-50
 //make some var for a really big zIndex
 
@@ -7,13 +9,7 @@ let highestZ = 1; //Keeping track of highestZ-index
 
 for (let i = 0; i<squareCount;i++){
     //make a square add
-    let square = document.createElement("div");
-    square.className = "square";
-    square.style.left = parseInt(Math.random()*650)+"px";
-    square.style.top = parseInt(Math.random()*250)+"px";
-    square.style.backgroundColor = getRandomColor();
-    //i can put a onclick and a function(this)
-    squareArea.append(square);
+    addSquare();
 }
 
 function getRandomColor(){
